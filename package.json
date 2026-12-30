@@ -1,5 +1,5 @@
 {
-  "name": "ai-doctor-cli",
+  "name": "ai-doctor",
   "version": "1.0.0",
   "description": "Zero-dependency CLI & MCP Server to diagnose ChatGPT, Claude, Gemini & Codex connectivity, proxy/TUN routing, region blocks, live official status, and billing/API errors.",
   "type": "module",
